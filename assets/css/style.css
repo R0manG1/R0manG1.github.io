@@ -221,7 +221,7 @@ main, .nav, .statusbar, .footer { position: relative; z-index: 2; }
 .metric-label { margin-top: 10px; font: 500 12px/1.4 var(--mono); color: var(--text-3); text-transform: uppercase; letter-spacing: .06em; }
 
 /* Sections */
-.section { max-width: var(--max-w); margin: 0 auto; padding: 120px var(--pad-x) 40px; scroll-margin-top: 100px; }
+.section { max-width: var(--max-w); margin: 0 auto; padding: 120px var(--pad-x) 40px; scroll-margin-top: 40px; }
 .label {
   font: 500 12px/1 var(--mono); color: var(--accent); text-transform: uppercase; letter-spacing: .14em;
   margin-bottom: 18px; display: flex; align-items: center; gap: 12px;
